@@ -8,7 +8,6 @@
 
 AI defect detection · Demand forecasting · Digital Twin · Chatbot
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4)
 ![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?logo=huawei&logoColor=white)
 
