@@ -11,7 +11,7 @@ AI defect detection · Demand forecasting · Digital Twin · Chatbot
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4)
 ![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?logo=huawei&logoColor=white)
 
-[Overview](#overview) · [Features](#key-features) · [Demos](#application-showcase) · [Architecture](#system-architecture) · [Deployment](#deployment-process) · [Cloud](#cloud-architecture) · [CI/CD](#cicd-pipeline) · [Conclusion](#conclusion)
+[Overview](#overview) · [Features](#key-features) · [Demos](#application-showcase) · [Architecture](#system-architecture) · [Deployment](#deployment-process) · [Cloud](#cloud-architecture) · [CI/CD](#cicd-pipeline) · [Achievements](#achievements) . [Conclusion](#conclusion)
 
 </div>
 
