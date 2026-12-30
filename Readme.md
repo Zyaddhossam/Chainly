@@ -177,7 +177,7 @@ Since the system includes multiple complex features, separate cloud architecture
 The following cloud architecture diagram illustrates how different components of the Chainly system are deployed within the Huawei Cloud environment. This diagram demonstrates how Huawei Cloud services interact to support the platform's core features while ensuring scalability, security, and high availability.
 
 <p align="center">
-  <img src="./Diagrams/Huewai/Diagram.png" alt="Huawei Cloud Architecture" width="900">
+  <img src="./Diagrams/Huawei/Diagram.png" alt="Huawei Cloud Architecture" width="900">
 </p>
 
 <p align="center"><em>Huawei Cloud Architecture</em></p>
@@ -199,7 +199,7 @@ The following cloud architecture diagram illustrates how different components of
 ### 2. Huawei Services Used
 
 <p align="center">
-  <img src="./Icons/Huewai.png" alt="Huawei Services Used" width="900">
+  <img src="./Icons/Huawei.png" alt="Huawei Services Used" width="900">
 </p>
 
 <p align="center"><em>Huawei Services Used</em></p>
