@@ -76,7 +76,7 @@ Explore Chainly's key features and overall web application through the following
 <p align="center">Identifies and analyzes manufacturing defects with computer vision.</p>
 </td>
 <td width="50%" valign="top">
-<a href="./Demos/Demand_Forcasting.mp4"><img src="./Demos/previews/Demand_Forcasting.gif" alt="Demand Forcasting demo" width="100%"></a>
+<a href="./Demos/Demand_Forecasting.mp4"><img src="./Demos/previews/Demand_Forecasting.gif" alt="Demand Forcasting demo" width="100%"></a>
 <h3 align="center">Demand Forecasting</h3>
 <p align="center">Predicts future demand to support planning and decisions.</p>
 </td>
@@ -206,13 +206,15 @@ The following cloud architecture diagram illustrates how different components of
 
 ## CI/CD Pipeline
 
-The Chainly deployment process incorporates a CI/CD pipeline to automate the build and deployment of system components. The pipeline integrates with the cloud infrastructure and ensures that updates can be deployed efficiently and consistently.
+The Chainly deployment process incorporates a **CI/CD pipeline** using GitHub Actions to automate the build and deployment of system components. Dedicated workflows are configured to handle the build, packaging, and deployment processes for different parts of the platform, ensuring that updates can be delivered efficiently and consistently.
 
-When developers push new changes to the source repository, the CI/CD pipeline is triggered automatically. The pipeline builds the updated components and prepares them for deployment within the Azure environment.
+When developers push new changes to the source repository, the corresponding workflow is triggered automatically. Each workflow executes the required build steps, prepares the updated components, and handles their deployment within the Azure environment.
 
 For AI-related services, container images are built during the pipeline process and pushed to **Azure Container Registry (ACR)**. These images are then deployed to the container infrastructure responsible for running AI workloads.
 
-The web application is deployed to **Azure App Service**, while application data is stored in **Azure SQL Database**. Sensitive configuration values required during deployment are securely retrieved from **Azure Key Vault**.
+The web application is deployed to **Azure App Service**, while application data is stored in **Azure SQL Database**. Sensitive configuration values required during deployment are securely managed through **Azure Key Vault**.
+
+The following example provides a **code snippet from one of the GitHub Actions YAML workflow files**, demonstrating part of the automated build and deployment process for the Angular web application.
 
 <details>
 <summary><b>View the web app deployment workflow</b></summary>
@@ -266,6 +268,21 @@ jobs:
 ```
 
 </details>
+
+
+## Achievements
+
+Throughout 2025–2026, Team Chainly participated in and earned recognition across several competitions, innovation challenges, and entrepreneurship programs.
+
+These achievements include multiple awards, grants, and financial support opportunities, with a combined value exceeding EGP 150,000, awarded to Team Chainly in recognition of its innovation, technical development, and potential impact.
+
+The following highlights showcase some of the competitions, awards, and financial support opportunities earned by the team throughout this journey.
+
+<p align="center">
+  <img src="./Demos/Achievements.jpg" alt="Huawei Services Used" width="900">
+</p>
+
+<p align="center"><em>Achievements</em></p>
 
 ## Conclusion
 
